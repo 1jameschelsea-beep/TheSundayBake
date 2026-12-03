@@ -1,0 +1,366 @@
+/* ----------------BASIC STYLING---------------- */
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #19110d;
+  color: #f4eee5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.button {
+  display: inline-block;
+  background-color: #4b321d;
+  color: #e9ded0;
+  border: 1px solid #9b8062;
+  padding: 10px 14px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.button span {
+  margin-left: 18px;
+  font-size: 10px;
+}
+
+.button:hover {
+  background-color: #6a492b;
+  transition: 0.3s;
+}
+
+.button a {
+  color: #e9ded0;
+  text-decoration: none;
+}
+
+
+
+/* ----------------MEDIA QUERY---------------- */
+
+
+
+
+@media (max-width: 700px) {
+  .hero {
+    display: block;
+  }
+
+  .hero-photo {
+    width: 100%;
+    min-height: 600px;
+  }
+
+  .hero-intro {
+    width: 100%;
+    padding: 55px 25px;
+  }
+
+  .receive-section {
+    display: block;
+  }
+
+  .receive-copy {
+    width: 100%;
+    padding: 55px 8%;
+  }
+
+  .receive-photo {
+    width: 100%;
+    min-height: 420px;
+  }
+
+  .about-section {
+    display: block;
+    padding: 65px 8%;
+  }
+
+  .about-photo {
+    width: 100%;
+    min-height: 300px;
+    margin-bottom: 35px;
+  }
+
+  .about-copy {
+    width: 100%;
+  }
+
+  .subscribe-box {
+    padding: 40px 22px;
+  }
+
+  .about-copy h2,
+  .subscribe-box h2 {
+    font-size: 32px;
+  }
+}
+
+
+
+/* ----------------HERO SECTION---------------- */
+
+
+
+.hero {
+  display: flex;
+  min-height: 610px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid #b8a998;
+}
+
+.hero-photo {
+  width: 66%;
+  min-height: 900px;
+  background-image: url("images/hero-bread.png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+
+.hero-intro {
+  width: 34%;
+  padding: 85px 35px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #211710;
+}
+
+.hero-intro-img {
+  width: 80%;
+  min-height: 200px;
+  background-image: url("images/passacaille.svg");
+  background-size: cover;
+  background-position: center;
+}
+
+.intro-copy {
+  max-width: 230px;
+  color: #c8bbae;
+  line-height: 1.4;
+  font-size: 15px;
+}
+
+.intro-strong {
+  max-width: 235px;
+  font-weight: bold;
+  line-height: 1.35;
+  font-size: 15px;
+}
+
+
+
+/* ----------------RECEIVE/BENEFITS SECTION---------------- */
+
+
+
+.receive-section {
+  display: flex;
+  min-height: 600px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid #b8a998;
+}
+
+.receive-copy {
+  width: 66%;
+  padding: 65px 10%;
+}
+
+.receive-copy h2 {
+  text-align: center;
+  font-size: 25px;
+  margin: 5px 0 45px;
+}
+
+.receive-photo {
+  width: 70%;
+  min-height: 600px;
+  background-image: url("images/sourdough.jpeg");
+  background-size: cover;
+  background-position: center;
+  margin: 50px;
+}
+
+
+.benefit {
+  max-width: 520px;
+  gap: 7%;
+  padding: 10px;
+}
+
+.benefit-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid #c9b9a8;
+  padding-bottom: 7px;
+}
+
+.benefit-heading span {
+  font-weight: bold;
+}
+
+.benefit h3 {
+  font-size: 17px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.benefit p {
+  color: #a99a8b;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: right;
+  margin: 9px 0 0;
+}
+
+.benefit:hover {
+  color: #c5a985;
+  transition: 0.3s;
+  padding: 10px;
+  background-color: #261b14;
+  border-radius: 10px;
+}
+
+
+/* ----------------ABOUT SECTION---------------- */
+
+
+
+.about-section {
+  display: flex;
+  align-items: center;
+  gap: 7%;
+  padding: 100px 12%;
+  border-bottom: 1px solid #b8a998;
+}
+
+.about-photo {
+  width: 42%;
+  min-height: 390px;
+  background-image: url("images/about-photo.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+.about-copy {
+  width: 51%;
+  max-width: 500px;
+}
+
+.about-label {
+  color: #b59b7e;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.about-copy h2,
+.subscribe-box h2 {
+  font-weight: normal;
+  font-size: 38px;
+  line-height: 1.15;
+}
+
+
+
+/* ----------------SUBSCRIBE SECTION---------------- */
+
+
+
+.subscribe-section {
+  padding: 50px 20px 100px;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe-box {
+  border: 1px solid #b8a998;
+  width: 100%;
+  max-width: 650px;
+  padding: 55px 65px;
+  text-align: center;
+}
+
+.subscribe-box h2 {
+  margin: 15px 0;
+}
+
+.subscribe-description {
+  color: #c5b8aa;
+  line-height: 1.6;
+  font-size: 14px;
+  max-width: 420px;
+  margin: 0 auto 25px;
+}
+
+
+
+/* ----------------FORM---------------- */
+
+
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  margin: 15px 0 7px;
+}
+
+label span {
+  color: #9d8c7b;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  background-color: #261b14;
+  color: #f4eee5;
+  border: 1px solid #806d5b;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #958575;
+}
+
+.submit-button {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.form-note {
+  color: #a99a8b;
+  font-size: 11px;
+  text-align: center;
+}
+
+.form-message {
+  text-align: center;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+footer {
+  border-top: 1px solid #4b3b2e;
+  padding: 25px;
+  text-align: center;
+  color: #a99a8b;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+

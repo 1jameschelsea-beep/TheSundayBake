@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+
+<head>
+<title>The Sunday Bake</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="hero-photo">
+  </div>
+
+  <div class="hero-intro">
+  <div class="hero-intro-img"></div>
+  <p class="intro-copy">Presents a little something from our bakery to your inbox.</p>
+  <p class="intro-strong">Discover seasonal favourites, fresh-from-the-oven updates, recipes, and stories from behind the counter.</p>
+  <div class="button"><a href="#subscribe">SUBSCRIBE TODAY <span>▼</span></a></div>
+  </div>
+</div>
+
+<div class="receive-section">
+
+  <div class="receive-copy">
+  <h2>What you'll receive</h2>
+  <div class="benefit">
+  <div class="benefit-heading">
+  <span>01</span>
+  <h3>Fresh from the Oven</h3>
+  </div>
+  <p>Be the first to hear about seasonal pastries, new creations, and limited bakery releases.</p>
+  </div>
+
+  <div class="benefit">
+  <div class="benefit-heading">
+  <span>02</span>
+      
+  <h3>Behind the Craft</h3>
+  </div>
+  <p>Take a closer look at the ingredients, techniques, and people that bring our baking to life.</p>
+  </div>
+
+  <div class="benefit">
+  <div class="benefit-heading">
+  <span>03</span>
+  <h3>Something to Try</h3>
+  </div>
+  <p>Discover recipes, baking tips, and inspiration to bring a little more creativity into your own kitchen.</p>
+  </div>
+
+  <div class="benefit">
+  <div class="benefit-heading">
+  <span>04</span>
+  <h3>Around the Bakery</h3>
+  </div>
+  <p>Stay up to date with upcoming events, special announcements, and everything happening in our little corner.</p>
+  </div>
+  </div>
+
+  <div class="receive-photo"></div>
+
+</div>
+
+<div class="about-section">
+
+<div class="about-photo"></div>
+
+<div class="about-copy">
+<p class="about-label">A LITTLE ABOUT US</p>
+<h2>Rooted in tradition.<br>Made for the present.</h2>
+<p>We believe good baking is about more than what comes out of the oven. It's about the ingredients we choose, the time we take, and the care that goes into every creation.</p>
+<p>Our bakery brings together time-honoured techniques and a contemporary approach, celebrating the simple pleasures of thoughtfully made food. 
+  The Sunday Bake is our way of sharing the stories, people, and inspiration behind it all.</p>
+</div>
+
+</div>
+
+<div class="subscribe-section" id="subscribe">
+
+<div class="subscribe-box">
+<p class="about-label">THE SUNDAY BAKE · A NOTE FROM OUR BAKERY</p>
+<h2>Save a little room<br>in your inbox.</h2>
+<p class="subscribe-description">Join us for fresh inspiration, seasonal updates, and a little reminder to slow down and savour something good.</p>
+
+<form id="subscribe-form">
+
+    <label for="name">First name <span>(optional)</span></label>
+    <input type="text" id="name" name="name" placeholder="Your first name">
+
+    <label for="email">Email address</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com">
+
+    <label for="interest">What are you most interested in? <span>(optional)</span></label>
+    <select id="interest" name="interest">
+        <option value="">Choose an interest</option>
+        <option value="Seasonal pastries">Seasonal pastries</option>
+        <option value="Bread and sourdough">Bread & sourdough</option>
+        <option value="Recipes and baking tips">Recipes & baking tips</option>
+        <option value="Bakery events">Bakery events</option>
+        <option value="Everything">A little bit of everything</option>
+    </select>
+
+    <button class="button submit-button" id="button" type="submit">SUBSCRIBE TODAY</button>
+
+    <p id="error" class="form-message"></p>
+
+    <p class="form-note">Twice a month, straight from our kitchen. Unsubscribe anytime.</p>
+
+</form>
+
+
+<p class="form-note">Twice a month, straight from our kitchen. Unsubscribe anytime.</p>
+
+</form>
+</div>
+
+</div>
+
+<footer>
+<p>PASSACAILLE · ARTISAN BAKERY</p>
+<p>Made with care, shared with you.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+<script>
+(function () {
+emailjs.init({
+publicKey: "4DtobTtcBNDvgIki-",
+});
+})();
+</script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
